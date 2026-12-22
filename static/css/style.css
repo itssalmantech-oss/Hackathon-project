@@ -1,0 +1,55 @@
+:root {
+    --payam-primary: #1746a2;
+    --payam-background: #f3f6fc;
+    --payam-card: #ffffff;
+    --payam-text: #12213f;
+    --payam-secondary-text: #45526e;
+    --payam-present: #157a3d;
+    --payam-absent: #b42318;
+    --payam-leave: #8a5a00;
+    --payam-urdu-font: "Noto Nastaliq Urdu", serif;
+}
+
+body {
+    background: var(--payam-background);
+    color: var(--payam-text);
+}
+
+.payam-header {
+    background: var(--payam-card);
+}
+
+.payam-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+    min-height: calc(100vh - 4rem);
+}
+
+.payam-sidebar {
+    background: var(--payam-card);
+}
+
+.payam-main {
+    padding: 1.5rem;
+}
+
+[dir="rtl"] {
+    font-family: var(--payam-urdu-font);
+    text-align: right;
+}
+
+.urdu-text {
+    font-family: var(--payam-urdu-font);
+    direction: rtl;
+    text-align: right;
+}
+
+@media (max-width: 767.98px) {
+    .payam-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .payam-sidebar {
+        min-height: auto;
+    }
+}
